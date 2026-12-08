@@ -16,6 +16,13 @@ Goal: **reliable `1.0` exam execution** with **minimum complexity for the human*
 
 Course folders live at `~/Desktop/Semester <N>/<Course>/`. Weekly progress lives in the user's **Notion** semester page (one Markdown page/semester, toggle heading per week, checkboxes `lecture understood` and `exercise done` per subject). Target: finish all material **2–3 weeks before each exam**.
 
+## Prerequisites
+
+This skill builds on two other skills. Install both next to it:
+
+1. **Socratic tutor skill (required):** Jane Street's `socratic-tutor` from https://github.com/janestreet/agent_skills/tree/master/socratic-tutor (MIT). All Socratic deepening, checks and repair in this skill follow its method.
+2. **Anki card skill (required):** an `anki-flashcards` skill that defines the cards you want: format, length, deck, tags and style. This skill does not define card style itself; it only enforces 8–15 s atomic cards and calls that skill for the rest. Write your own to match how you like your cards.
+
 ---
 
 ## 1. Core Rules (Keep It Simple)

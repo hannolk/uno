@@ -14,4 +14,9 @@ Copy this folder into your skills directory, e.g. `~/.gemini/config/skills/uni-b
 
 `scripts/anki.py` talks to an Anki MCP server at `http://127.0.0.1:3141/` (override with `ANKI_MCP_URL`). Python 3.9+ stdlib only.
 
-The skill expects a companion `anki-flashcards` skill for card-writing rules.
+## Prerequisites
+
+You need two other skills installed next to this one:
+
+1. **Socratic tutor:** Jane Street's [`socratic-tutor`](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) (MIT). uni-bot uses it for all Socratic explaining, checks and repair.
+2. **An Anki card skill** named `anki-flashcards` that describes the cards *you* want (format, length, deck, tags, style). uni-bot only enforces short 8–15 s cards and leaves the rest to that skill, so write one that matches your own taste.
