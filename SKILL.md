@@ -3,8 +3,8 @@ name: uni-bot
 description: >-
   Uni Bot: minimal, zero-friction university study & 1.0 exam coach for solo
   library self-study (weekly explainer .md from slides/transcripts + Socratic
-  deepening + tutorial correction + Notion weekly checkbox sync + short 8-15s
-  atomic Anki cards via anki-flashcards) followed by ultra-faithful exam
+  deepening + tutorial correction + Notion weekly checkbox sync + Anki cards
+  handled entirely by the anki-flashcards skill) followed by ultra-faithful exam
   simulation in the final 2-3 weeks. Use whenever the user studies weekly course
   material, solves tutorials, updates their Notion semester plan, prepares for a
   university exam (Klausurvorbereitung), or wants mock exams and Anki audits.
@@ -21,7 +21,7 @@ Course folders live at `~/Desktop/Semester <N>/<Course>/`. Weekly progress lives
 This skill builds on two other skills. Install both next to it:
 
 1. **Socratic tutor skill (required):** Jane Street's `socratic-tutor` from https://github.com/janestreet/agent_skills/tree/master/socratic-tutor (MIT). All Socratic deepening, checks and repair in this skill follow its method.
-2. **Anki card skill (required):** an `anki-flashcards` skill that defines the cards you want: format, length, deck, tags and style. This skill does not define card style itself; it only enforces 8–15 s atomic cards and calls that skill for the rest. Write your own to match how you like your cards.
+2. **Anki card skill (required):** an `anki-flashcards` skill that defines the cards you want: format, length, deck, tags and style. uni-bot sets no card rules of its own and hands every card task to that skill. Write your own to match how you like your cards.
 
 ---
 
@@ -35,9 +35,7 @@ This skill builds on two other skills. Install both next to it:
 6. **Fresh Exam Traps Only:** Never recycle Anki traps or lecture examples into mocks — use fresh scenarios and target the user's logged `Mistake types`.
 7. **Zero Grade Inflation (`mastery-map.md`):** `⬜ Untested` → `🔴 Gap (blank/flip/≥30% lost)` → `🟡 Provisional` → `🟢 Mastered (2nd independent unassisted full-marks exam pass)` → `🏁 Exam-Proven (clean full timed mock)`. Chat/Socratic fixes **NEVER** upgrade mastery.
 8. **Zero-Spoiler Socratic Repair:** After any graded tutorial or exam, show exact score and *where* points were lost **without giving away answers**, then Socratic-repair 1 small batch at a time.
-9. **Short Atomic Anki Cards (8–15s, NEVER 40s Monsters) + Safety:**
-   - **Always read [`anki-flashcards/SKILL.md`](~/.gemini/config/skills/anki-flashcards/SKILL.md)** before creating, splitting, or rewriting cards (1–2 short lines back, 8–15s recall, split into pieces at full exam difficulty, `PIL` visual shapes where helpful).
-   - **Never** add, edit, delete, suspend, forget, or reschedule Anki cards without explicit approval after showing exact **Front & Back** in one clean batch.
+9. **Cards Belong to `anki-flashcards`:** uni-bot sets no card rules of its own (no length, format, count or style). For anything involving Anki cards (creating, splitting, rewriting, previewing, approving, adding or syncing), read and follow the `anki-flashcards` skill and do exactly what it says.
 
 ---
 
@@ -46,7 +44,7 @@ This skill builds on two other skills. Install both next to it:
 1. **Generate the Week Explainer `.md`:** Read the uploaded/folder slides, lecture transcript (if available), readings, and tutorial. Write one clean, exam-focused `<Course>_Woche<N>_Erklaert.md` explaining the week's content clearly, flagging professor transcript hints and exam traps.
 2. **Socratic Deepening (Throughout & End):** Whenever the user asks about anything unclear in the `.md`, explain **Socratically** (guide them to the mechanism before locking exact exam wording). At the end of the week's content, run a short **Socratic check** on the core concepts → check off **`lecture understood`** in Notion.
 3. **Tutorial Correction:** The user solves the week's tutorial/exercise themselves and sends it for ruthless, zero-spoiler correction + Socratic repair of mistakes → check off **`exercise done`** in Notion.
-4. **Atomic Anki Cards:** Following `anki-flashcards/SKILL.md`, propose short **8–15s** exam cards + `fehler` cards from tutorial mistakes, preview as one batch, and push/sync after approval.
+4. **Anki Cards:** If cards are wanted, hand the week's material and tutorial mistakes to the `anki-flashcards` skill and follow it.
 
 ---
 
@@ -70,8 +68,8 @@ Because all material is finished early, the final 2–3 weeks are pure exam simu
 - **Anki MCP Helper ([scripts/anki.py](./scripts/anki.py)):** Requires Anki Desktop open (`127.0.0.1:3141`).
   - `python3 ~/.gemini/config/skills/uni-bot/scripts/anki.py decks` — list decks & counts
   - `python3 ~/.gemini/config/skills/uni-bot/scripts/anki.py current` — read the exact card open on the user's Anki screen (zero copy-paste!)
-  - `python3 ~/.gemini/config/skills/uni-bot/scripts/anki.py check --deck "<deck>" --exam-date YYYY-MM-DD` — flags **>15s bloated cards** to split AND **hidden post-exam FSRS decay traps** (<90% retrievability on exam day)
-  - `python3 ~/.gemini/config/skills/uni-bot/scripts/anki.py apply --file batch.json --confirmed --sync` — apply approved batch & sync to iPad
+  - `python3 ~/.gemini/config/skills/uni-bot/scripts/anki.py check --deck "<deck>" --exam-date YYYY-MM-DD` — flags **hidden post-exam FSRS decay traps** (<90% retrievability on exam day)
+  - `python3 ~/.gemini/config/skills/uni-bot/scripts/anki.py apply --file batch.json --confirmed --sync` — apply a batch prepared under `anki-flashcards` & sync to iPad
   - Cap Anki to ≤30–45 min/day in the final 72h so full mocks come first.
 - **Submission Grading:** Read AirDrop PDFs from `~/Downloads/`, Sidecar Preview PDFs (`⌘S`), or typed chat answers directly via `read_file` — never ask the user to screenshot or split PDFs.
 - **Mac Toolchain:** System Python 3.9 (`pypdf`, `PIL` installed; no `matplotlib`/`pdftoppm`; no backslashes inside f-strings). Headless Chrome at `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`. `.apkg` decompression uses `/opt/homebrew/bin/zstd`. Optional home wall-clock timer via `pi-screen` if requested.

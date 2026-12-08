@@ -5,7 +5,7 @@ An agent skill (for Gemini CLI / Claude Code style `SKILL.md` skills) that coach
 - weekly explainer notes from slides and lecture transcripts
 - Socratic deepening and zero-spoiler tutorial correction
 - Notion weekly checkbox sync
-- short atomic Anki cards (8–15 s recall) via an Anki MCP helper
+- Anki cards, handed entirely to your own `anki-flashcards` skill, plus an Anki MCP helper (exam-day forgetting check, apply & sync)
 - faithful timed mock exams in the final 2–3 weeks
 
 ## Install
@@ -19,4 +19,4 @@ Copy this folder into your skills directory, e.g. `~/.gemini/config/skills/uni-b
 You need two other skills installed next to this one:
 
 1. **Socratic tutor:** Jane Street's [`socratic-tutor`](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) (MIT). uni-bot uses it for all Socratic explaining, checks and repair.
-2. **An Anki card skill** named `anki-flashcards` that describes the cards *you* want (format, length, deck, tags, style). uni-bot only enforces short 8–15 s cards and leaves the rest to that skill, so write one that matches your own taste.
+2. **An Anki card skill** named `anki-flashcards` that describes the cards *you* want (format, length, deck, tags, style). uni-bot sets no card rules of its own and leaves everything about cards to that skill, so write one that matches your own taste.

@@ -71,25 +71,19 @@ def clean_text(raw):
 
 
 def cmd_check(c, args):
-    """Combined deck health: >15s bloated cards + optional exam-day FSRS decay traps."""
+    """Exam-day FSRS decay check. Card content/style is left to the anki-flashcards skill."""
     nids = find_notes(c, 'deck:"%s" -is:suspended' % args.deck)
     notes = notes_info(c, nids)
-    bloated, cids, meta = [], [], {}
+    cids, meta = [], {}
 
     for n in notes:
         f = n.get("fields", {})
         ft, _ = clean_text((f.get("Front") or {}).get("value", ""))
-        bt, bl = clean_text((f.get("Back") or {}).get("value", ""))
-        words = len(bt.split()) if bt else 0
-        sec = round(words / 2.4 + max(0, bl - 1), 1)
-        if words > 32 or sec > 15.0 or bl > 4 or ft.count("?") >= 2:
-            bloated.append({"note_id": n["noteId"], "sec": sec, "words": words, "lines": bl, "front": ft[:110], "back": bt[:140]})
         for cid in n.get("cards", []):
             cids.append(cid)
             meta[cid] = {"note_id": n["noteId"], "front": ft[:110], "tags": n.get("tags", [])}
 
-    bloated.sort(key=lambda x: -x["sec"])
-    out = {"deck": args.deck, "active_notes": len(notes), "bloated_gt_15s": len(bloated), "worst_bloated": bloated[:25]}
+    out = {"deck": args.deck, "active_notes": len(notes)}
 
     if args.exam_date:
         days = max(0, (datetime.date.fromisoformat(args.exam_date) - datetime.date.today()).days)
@@ -150,7 +144,7 @@ def main():
     sub.add_parser("sync")
     pc = sub.add_parser("check")
     pc.add_argument("--deck", required=True)
-    pc.add_argument("--exam-date", help="YYYY-MM-DD for FSRS exam-day decay check")
+    pc.add_argument("--exam-date", required=True, help="YYYY-MM-DD for FSRS exam-day decay check")
     pc.add_argument("--min-r", type=float, default=0.90)
     pa = sub.add_parser("apply")
     pa.add_argument("--file", required=True)
