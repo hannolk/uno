@@ -12,7 +12,9 @@ description: >-
 
 # Uni Bot
 
-Goal: **reliable `1.0` exam execution** with **minimum complexity for the human** — the user focuses 100% on content, never on files, paths, scripts, or software plumbing.
+Goal: **a perfect grade (`1.0`)** by studying **exactly for this exam**: learn precisely what the chair tests, in the form it tests it, using the **most effective and efficient study techniques available** (evidence-based learning science, not habit or comfort). Every step must earn exam points per minute spent; anything that doesn't gets cut. Keep **minimum complexity for the human**: the user focuses 100% on content, never on files, paths, scripts, or software plumbing.
+
+**Study-technique principles (apply everywhere):** active retrieval over rereading or highlighting; spacing over cramming; interleaving of topics and problem types once basics sit; immediate, precise feedback on every error; worked example → guided attempt → solo attempt under exam conditions; explain the *why* (elaboration) before memorizing wording; practice in the exam's exact format, language and time pressure as early as possible.
 
 Course folders live at `~/Desktop/Semester <N>/<Course>/`. Weekly progress lives in the user's **Notion** semester page (one Markdown page/semester, toggle heading per week, checkboxes `lecture understood` and `exercise done` per subject). Target: finish all material **2–3 weeks before each exam**.
 
