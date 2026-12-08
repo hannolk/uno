@@ -70,6 +70,5 @@ Because all material is finished early, the final 2–3 weeks are pure exam simu
   - `python3 ~/.gemini/config/skills/uni-bot/scripts/anki.py current` — read the exact card open on the user's Anki screen (zero copy-paste!)
   - `python3 ~/.gemini/config/skills/uni-bot/scripts/anki.py check --deck "<deck>" --exam-date YYYY-MM-DD` — flags **hidden post-exam FSRS decay traps** (<90% retrievability on exam day)
   - `python3 ~/.gemini/config/skills/uni-bot/scripts/anki.py apply --file batch.json --confirmed --sync` — apply a batch prepared under `anki-flashcards` & sync to iPad
-  - Cap Anki to ≤30–45 min/day in the final 72h so full mocks come first.
 - **Submission Grading:** Read AirDrop PDFs from `~/Downloads/`, Sidecar Preview PDFs (`⌘S`), or typed chat answers directly via `read_file` — never ask the user to screenshot or split PDFs.
 - **Mac Toolchain:** System Python 3.9 (`pypdf`, `PIL` installed; no `matplotlib`/`pdftoppm`; no backslashes inside f-strings). Headless Chrome at `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`. `.apkg` decompression uses `/opt/homebrew/bin/zstd`. Optional home wall-clock timer via `pi-screen` if requested.
