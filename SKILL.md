@@ -20,10 +20,11 @@ Course folders live at `~/Desktop/Semester <N>/<Course>/`. Weekly progress lives
 
 ## Prerequisites
 
-This skill builds on two other skills. Install both next to it:
+This skill builds on two other skills and one Anki add-on:
 
 1. **Socratic tutor skill (required):** Jane Street's `socratic-tutor` from https://github.com/janestreet/agent_skills/tree/master/socratic-tutor (MIT). All Socratic deepening, checks and repair in this skill follow its method.
 2. **Anki card skill (required):** an `anki-flashcards` skill that defines the cards you want: format, length, deck, tags and style. uni-bot sets no card rules of its own and hands every card task to that skill. Write your own to match how you like your cards.
+3. **Anki MCP Server add-on (required for the Anki helper):** "Anki MCP Server" by ankimcp.ai, AnkiWeb code `124672614` (https://ankiweb.net/shared/info/124672614, site https://ankimcp.ai). Install in Anki Desktop via *Tools → Add-ons → Get Add-ons…* with that code and restart Anki. Default settings work: it serves MCP over HTTP at `http://127.0.0.1:3141/` while Anki is open. `scripts/anki.py` only uses tools that are on by default.
 
 ---
 
@@ -68,7 +69,7 @@ Because all material is finished early, the final 2–3 weeks are pure exam prac
 
 ## 4. Environment & Anki Helper
 
-- **Anki MCP Helper ([scripts/anki.py](./scripts/anki.py)):** Requires Anki Desktop open (`127.0.0.1:3141`).
+- **Anki MCP Helper ([scripts/anki.py](./scripts/anki.py)):** Requires Anki Desktop open with the **Anki MCP Server** add-on (AnkiWeb `124672614`, see Prerequisites) serving at `127.0.0.1:3141`.
   - `python3 ~/.gemini/config/skills/uni-bot/scripts/anki.py decks` — list decks & counts
   - `python3 ~/.gemini/config/skills/uni-bot/scripts/anki.py current` — read the exact card open on the user's Anki screen (zero copy-paste!)
   - `python3 ~/.gemini/config/skills/uni-bot/scripts/anki.py check --deck "<deck>" --exam-date YYYY-MM-DD` — flags **hidden post-exam FSRS decay traps** (<90% retrievability on exam day)
