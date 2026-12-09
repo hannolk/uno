@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Minimal Anki MCP CLI for uni-bot (http://127.0.0.1:3141/). Python 3.9 stdlib only."""
+"""Minimal Anki MCP CLI for uno (http://127.0.0.1:3141/). Python 3.9 stdlib only."""
 import argparse, base64, datetime, html, json, math, os, re, sys, urllib.error, urllib.request
 
 URL = os.environ.get("ANKI_MCP_URL", "http://127.0.0.1:3141/")
@@ -29,7 +29,7 @@ class MCP:
         return json.loads(raw)
 
     def connect(self):
-        self._post("initialize", {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "uni-bot", "version": "1.0"}})
+        self._post("initialize", {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "uno", "version": "1.0"}})
         return self
 
     def call(self, name, args=None):
@@ -137,7 +137,7 @@ def cmd_apply(c, args):
 
 
 def main():
-    p = argparse.ArgumentParser(description="Minimal Anki MCP CLI for uni-bot.")
+    p = argparse.ArgumentParser(description="Minimal Anki MCP CLI for uno.")
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("decks")
     sub.add_parser("current")

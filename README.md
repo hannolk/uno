@@ -1,4 +1,4 @@
-# uni-bot
+# uno
 
 An agent skill (for Gemini CLI / Claude Code style `SKILL.md` skills) with one goal: a perfect grade by studying exactly for the exam, using the most effective and efficient study techniques available (retrieval practice, spacing, interleaving, immediate feedback, exam-format practice). It covers:
 
@@ -10,7 +10,7 @@ An agent skill (for Gemini CLI / Claude Code style `SKILL.md` skills) with one g
 
 ## Install
 
-Copy this folder into your skills directory, e.g. `~/.gemini/config/skills/uni-bot` or `~/.claude/skills/uni-bot`.
+Copy this folder into your skills directory, e.g. `~/.gemini/config/skills/uno` or `~/.claude/skills/uno`.
 
 `scripts/anki.py` talks to an Anki MCP server at `http://127.0.0.1:3141/` (override with `ANKI_MCP_URL`). Python 3.9+ stdlib only.
 
@@ -18,8 +18,8 @@ Copy this folder into your skills directory, e.g. `~/.gemini/config/skills/uni-b
 
 You need two other skills installed next to this one, plus one Anki add-on:
 
-1. **Socratic tutor:** Jane Street's [`socratic-tutor`](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) (MIT). uni-bot uses it for all Socratic explaining, checks and repair.
-2. **An Anki card skill** named `anki-flashcards` that describes the cards *you* want (format, length, deck, tags, style). uni-bot sets no card rules of its own and leaves everything about cards to that skill, so write one that matches your own taste.
+1. **Socratic tutor:** Jane Street's [`socratic-tutor`](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) (MIT). uno uses it for all Socratic explaining, checks and repair.
+2. **An Anki card skill** named `anki-flashcards` that describes the cards *you* want (format, length, deck, tags, style). uno sets no card rules of its own and leaves everything about cards to that skill, so write one that matches your own taste.
 3. **Anki MCP Server add-on** by [ankimcp.ai](https://ankimcp.ai), AnkiWeb code [`124672614`](https://ankiweb.net/shared/info/124672614). In Anki Desktop: *Tools → Add-ons → Get Add-ons…*, paste the code, restart. With default settings it serves MCP at `http://127.0.0.1:3141/` while Anki is open, which is what `scripts/anki.py` talks to.
 
 ## Optional tools
