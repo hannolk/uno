@@ -2,7 +2,7 @@
 
 An agent skill (for Gemini CLI / Claude Code style `SKILL.md` skills) with one goal: a perfect grade by studying exactly for the exam, using the most effective and efficient study techniques available (retrieval practice, spacing, interleaving, immediate feedback, exam-format practice). It covers:
 
-- weekly explainer notes from slides and lecture transcripts
+- weekly explainer notes from slides and lecture transcripts, folded into one full course content file
 - Socratic deepening and zero-spoiler tutorial correction
 - Notion weekly checkbox sync
 - Anki cards, handed entirely to your own `anki-flashcards` skill, plus an Anki MCP helper (exam-day forgetting check, apply & sync)

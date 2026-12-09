@@ -29,6 +29,14 @@ You own the route to the grade; the user does the learning. Keep the whole cours
 - Find files yourself; do not ask the user for paths.
 - Use the exam's language for everything.
 
+## Full course file
+
+Keep one file per course with the complete course content, e.g. `<Course>_Full.md` in the course folder. It is the single place the user can learn the whole course from.
+
+- Organize it by topic, not by lecture date, and keep it exam-focused: every concept, definition, formula, method, and worked example the exam can draw on, plus lecturer hints, exam weights, and common traps.
+- Update it every week from the new material; merge, correct, and cut so it stays one clean, current document rather than a pile of weekly notes.
+- In the exam phase, it is the basis for the exam map and for practice questions, and the user's final reference for review.
+
 ## Study principles
 
 Apply these everywhere:
@@ -44,7 +52,7 @@ Apply these everywhere:
 
 Aim to finish all material 2-3 weeks before the exam.
 
-1. **Explain the week.** Write one short, exam-focused explainer of the week's content. Flag lecturer hints and likely traps.
+1. **Explain the week.** Write one short, exam-focused explainer of the week's content. Flag lecturer hints and likely traps. Then fold the week into the full course file.
 2. **Deepen Socratically.** When the user asks about anything, follow the `socratic-tutor` method: make them reason to the mechanism before giving exam wording. Close the week with a short check of the core ideas.
 3. **Correct the tutorial.** The user solves it alone, then sends it. Grade it strictly (see below), then repair the mistakes with questions.
 4. **Cards.** If the user wants flashcards, hand the material and their mistakes to the `anki-flashcards` skill and follow it. This skill sets no card rules of its own.
@@ -54,7 +62,7 @@ Aim to finish all material 2-3 weeks before the exam.
 
 The final 2-3 weeks are practice.
 
-1. **Map the exam.** From past exams and lecture hints, work out what gets tested, how often, in which format, and for how many points. Keep a mastery map (below).
+1. **Map the exam.** From the full course file, past exams, and lecture hints, work out what gets tested, how often, in which format, and for how many points. Keep a mastery map (below).
 2. **Practice in whatever form fits.** Short targeted sets, transfer questions in chat, or full timed mocks; there is no fixed number or layout. Simulate real exam conditions when that tests readiness better. Target untested topics, gaps, and recurring mistake types first.
 3. **Hold the bar.** Questions are at least at the level of the past exams, harder where useful. Put the weight on deep understanding and reasoning: explain why, derive, connect concepts, apply them to new cases, spot traps. Recall questions are fine where the exam asks for them.
 4. **Keep questions fresh.** Never reuse lecture examples, tutorial tasks, or flashcard content as practice questions.
