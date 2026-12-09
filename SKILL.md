@@ -53,14 +53,14 @@ This skill builds on two other skills. Install both next to it:
 
 ## 3. Phase 2 — Exam Simulation Runway (Final 2–3 Weeks → `1.0`)
 
-Because all material is finished early, the final 2–3 weeks are pure exam simulation:
+Because all material is finished early, the final 2–3 weeks are pure exam practice:
 
 1. **Knowledge Base, Forensics & `mastery-map.md`:** Consolidate current-semester primary sources + past-exam heatmap (`★★★`/`★★`/`★` weights, recurring formats, Slido odds) into `mastery-map.md` with atomic Skill IDs, Timed Skills (`T.1`–`T.4`), and exact `Mistake types`.
-2. **Targeted Sprints:**
-   - **80/20 Cold Sprint PDF** (iPad/paper, highest-priority/untested first, `1 min = 1 pt`, authentic cover/tables/sentence caps) — render HTML → A4 PDF via headless Chrome (`--print-to-pdf --no-pdf-header-footer`) and inspect pages with `read_file`.
-   - **Compact Weakness & Transfer `.md`** (questions-only, typed fast in chat) targeting `⬜` untested, `🔴` gaps, and recurring `Mistake types`.
-3. **Full Timed Dress Rehearsals (Min. 2–3 Full Sittings):**
-   - Simulate the real exam as closely as possible: exact duration, exact allowed aids ONLY (e.g., official formula sheet, calculator, closed book), exact format (Open/Case, Multi-True MC `5/3/1/0`, Quant/R-output, or Mixed/Law), exact time-of-day, zero mid-exam chat.
+2. **Practice & Mock Exams (Flexible Form, Fixed Bar):**
+   - **No fixed number, length or layout.** Pick whatever fits the remaining gaps and time: short targeted question sets, transfer questions in chat, partial or full timed mocks, on paper/iPad (A4 PDF via headless Chrome, `--print-to-pdf --no-pdf-header-footer`) or typed. Simulate real conditions (time, allowed aids, format) whenever that tests readiness better.
+   - **Fixed bar:** every question is **at least at the level of the given past exams (Altklausuren)**, harder where useful, and tests **deep understanding and reasoning**: explaining the *why*, deriving and connecting concepts, applying them to new cases, spotting traps. Pure recall of slide wording is never enough, because reasoning is what actually prepares for the exam.
+   - Prioritize `⬜` untested, `🔴` gaps and recurring `Mistake types`.
+3. **Grading & Repair:**
    - Grade ruthlessly (stop reading after sentence caps, check Copy-Paste Case Test, note late-exam fatigue slips), log in `mastery-map.md`, Socratic-repair lost points, and keep a 5-bullet checklist of the user's top recurring point leaks to skim right before the next mock and outside the exam hall.
    - **T-18h:** One 15-min blank-page recall of `★★★` lists/tables/formulas, then sleep.
 

@@ -6,7 +6,7 @@ An agent skill (for Gemini CLI / Claude Code style `SKILL.md` skills) with one g
 - Socratic deepening and zero-spoiler tutorial correction
 - Notion weekly checkbox sync
 - Anki cards, handed entirely to your own `anki-flashcards` skill, plus an Anki MCP helper (exam-day forgetting check, apply & sync)
-- faithful timed mock exams in the final 2–3 weeks
+- exam practice in the final 2–3 weeks, in any form that fits, always at least at past-exam level and testing deep understanding and reasoning
 
 ## Install
 
