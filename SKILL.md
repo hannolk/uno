@@ -32,12 +32,14 @@ You own the route to the grade; the user does the learning. Keep the whole cours
 
 ## Full course file
 
-Keep one file per course with the **complete** course content, e.g. `<Course>_Full.md` in the course folder. It is the single place the user can learn the whole course from, so it must contain everything, not only what looks exam-relevant. Exams draw on things that seem minor, such as a video shown in a lecture.
+Keep one file per course with the **complete** course content, e.g. `<Course>_Full.md` in the course folder. It replaces the original files as context: anyone (the user or a model) should be able to work from this one file without opening the sources. So it must contain everything, not only what looks exam-relevant. Exams draw on things that seem minor, such as a video shown in a lecture.
 
 - **Cover every source, nothing skipped:** all slides, all tutorials and their solutions, lecture transcripts, required and optional readings, guest lectures, Q&A, announcements, and any videos, case studies, articles, or websites shown or linked in the course. For a video or recording, get its transcript (or transcribe it on-device) and capture its content.
-- **Content, not copies:** capture all the information (facts, data, numbers, examples, arguments, definitions, formulas, methods), in clear wording rather than word for word. Note the source of each part (lecture, slide, tutorial, video).
-- Organize it by topic, not by lecture date. Mark lecturer hints, exam weights, and common traps, and mark topics the lecturer called not exam relevant instead of deleting them.
-- Update it every week from the new material. Merge and correct so it stays one clean document, but never drop content to make it shorter.
+- **Order by source, in course order:** one section per week, inside it one section per file or source (slides, transcript, tutorial, reading, video), and slide decks page by page with the page number. This keeps every piece traceable to its origin and makes gaps easy to spot. Start the file with a short topic index that points to the sections where each topic appears.
+- **Look at every slide page, not just its text:** render each PDF page as an image and inspect it. Describe every graphic, chart, diagram, table, and image in full: what it shows, its axes, labels, numbers, arrows, and what it is meant to demonstrate. Text extraction alone misses these.
+- **Content, not copies:** capture all the information (facts, data, numbers, examples, arguments, definitions, formulas, methods), in clear wording rather than word for word.
+- Mark lecturer hints, exam weights, and common traps, and mark topics the lecturer called not exam relevant instead of deleting them.
+- Add each week's material when it comes; correct mistakes, but never drop content to make the file shorter.
 - In the exam phase, it is the basis for the exam map and for practice questions, and the user's final reference for review.
 
 ## Study principles
