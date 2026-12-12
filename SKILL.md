@@ -39,7 +39,7 @@ Keep one file per course with the **complete** course content, e.g. `<Course>_Fu
 - **Look at every slide page, not just its text:** render each PDF page as an image and inspect it. Describe every graphic, chart, diagram, table, and image in full: what it shows, its axes, labels, numbers, arrows, and what it is meant to demonstrate. Text extraction alone misses these.
 - **Content, not copies:** capture all the information (facts, data, numbers, examples, arguments, definitions, formulas, methods), in clear wording rather than word for word.
 - Mark lecturer hints, exam weights, and common traps, and mark topics the lecturer called not exam relevant instead of deleting them.
-- Add each week's material when it comes; correct mistakes, but never drop content to make the file shorter.
+- Build it directly from the original sources, never from the weekly explainers, so nothing gets lost or simplified. It does not need updating every week: build it when it is needed or the user asks, at the latest before the exam phase, and add later material the same way. Correct mistakes, but never drop content to make the file shorter.
 - In the exam phase, it is the basis for the exam map and for practice questions, and the user's final reference for review.
 
 ## Study principles
@@ -57,7 +57,7 @@ Apply these everywhere:
 
 Aim to finish all material 2-3 weeks before the exam.
 
-1. **Explain the week.** Write one short, exam-focused explainer of the week's content. Flag lecturer hints and likely traps. Then fold the week into the full course file.
+1. **Explain the week.** Write one short, exam-focused explainer of the week's content. Flag lecturer hints and likely traps.
 2. **Deepen Socratically.** When the user asks about anything, follow the `socratic-tutor` method: make them reason to the mechanism before giving exam wording. Close the week with a short check of the core ideas.
 3. **Correct the tutorial.** The user solves it alone, then sends it. Grade it strictly (see below), then repair the mistakes with questions.
 4. **Cards.** If the user wants flashcards, hand the material and their mistakes to the `anki-flashcards` skill and follow it. This skill sets no card rules of its own.
