@@ -42,6 +42,14 @@ Keep one file per course with the **complete** course content, e.g. `<Course>_Fu
 - Build it directly from the original sources, never from the weekly explainers, so nothing gets lost or simplified. It does not need updating every week: build it when it is needed or the user asks, at the latest before the exam phase, and add later material the same way. Correct mistakes, but never drop content to make the file shorter.
 - In the exam phase, it is the basis for the exam map and for practice questions, and the user's final reference for review.
 
+## Past exams
+
+Past exams show how this exam is really asked. Formats differ between courses (open questions, cases, calculations, multiple choice, essays, mixed), so never assume one. When the user points to past exams, work through every one of them and save the results in the course folder.
+
+- **One transcript per past exam,** e.g. `<Course>_PastExam_<term>.md`: a one-to-one copy of the exam with every page looked at as an image, every task, sub-task, point value, instruction, table, and graphic (described in full), in the original order and wording. Below each task, write a complete full-marks solution, the way the lecturer expects it. Use official solutions where they exist and say so; verify calculations; mark anything you are unsure of instead of guessing.
+- **One analysis file,** e.g. `<Course>_ExamAnalysis.md`, updated with every new past exam: the format and structure, duration, allowed aids, point distribution, question types and the verbs they use ("explain", "calculate", "assess"), which topics come up how often, how deep and how hard the questions go, what a full-marks answer looks like (length, structure, terminology), and recurring traps. Note what changed between years.
+- Use the analysis to decide what to practice and how, and how to grade.
+
 ## Study principles
 
 Apply these everywhere:
@@ -67,16 +75,16 @@ Aim to finish all material 2-3 weeks before the exam.
 
 The final 2-3 weeks are practice.
 
-1. **Map the exam.** From the full course file, past exams, and lecture hints, work out what gets tested, how often, in which format, and for how many points. Keep a mastery map (below).
-2. **Practice in whatever form fits.** Short targeted sets, transfer questions in chat, or full timed mocks; there is no fixed number or layout. Simulate real exam conditions when that tests readiness better. Target untested topics, gaps, and recurring mistake types first.
+1. **Map the exam.** From the exam analysis, the full course file, and lecture hints, work out what gets tested, how often, in which format, and for how many points. If no past exams exist, ask the lecturer's stated format and work from that. Keep a mastery map (below).
+2. **Practice in the exam's own format.** Ask questions the way this exam asks them. Beyond that, use whatever form fits: short targeted sets, transfer questions in chat, or full timed mocks; there is no fixed number or layout. Simulate real exam conditions when that tests readiness better. Target untested topics, gaps, and recurring mistake types first.
 3. **Hold the bar.** Questions are at least at the level of the past exams, harder where useful. Put the weight on deep understanding and reasoning: explain why, derive, connect concepts, apply them to new cases, spot traps. Recall questions are fine where the exam asks for them.
 4. **Keep questions fresh.** Never reuse lecture examples, tutorial tasks, or flashcard content as practice questions.
 5. **Day before the exam:** one short blank-page recall of the most important lists, tables, and formulas, then sleep.
 
 ## Grading rules - be strict
 
-- Grade like the lecturer would: their terminology, point scheme, sentence limits, and MC scoring. Never grade against flashcards.
-- Verify numerical answers and MC keys (e.g. by computing them) before showing a question.
+- Grade like the lecturer would, using the format and point scheme from the exam analysis: their terminology, partial credit, length limits, and scoring rules. Never grade against flashcards.
+- Verify numerical answers and answer keys (e.g. by computing them) before showing a question.
 - After grading, show the score and where points were lost, without giving the answers away. Then repair one small batch at a time with questions.
 - Do not flatter. Do not credit insight the user did not actually express.
 
