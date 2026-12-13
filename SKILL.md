@@ -44,13 +44,14 @@ Work backward from the exam date: what the exam demands, where the user stands, 
 2. **Deepen Socratically.** Work through it with the user using the `socratic-tutor` method. Close with a short check of the core ideas.
 3. **Correct the tutorial.** The user solves it alone; grade it strictly, then repair mistakes with questions.
 4. **Cards.** If wanted, hand the material and mistakes to `anki-flashcards` and follow it. Uno sets no card rules.
-5. **Progress.** If the user tracks progress (e.g. in Notion), tick off "lecture understood" and "exercise done".
+5. **Course file.** Add the week's material to the full course file, from the originals.
+6. **Progress.** Update the mastery map. If the user tracks progress elsewhere (e.g. in Notion), tick off "lecture understood" and "exercise done".
 
 ## Full course file
 
 One file per course, e.g. `<Course>_Full.md`, with **everything** in the course, not only what looks exam-relevant: exams draw on minor things, like a video shown in a lecture. It replaces the originals as context, so the user or a model can work from it alone.
 
-- Build it from the original sources, never from the explainers. Build it when needed or asked, at the latest before the exam phase; add later material the same way. Never drop content to shorten it.
+- Create it at the start of the course and add each new week's material as it comes, always from the original sources, never from the explainers. Never drop content to shorten it.
 - Cover every source: all slides, tutorials and solutions, transcripts, readings, guest lectures, announcements, and every video, case, article, or website shown or linked.
 - Order by source: per week, per file, slides page by page with page numbers. Start with a short topic index.
 - Render every PDF page as an image and look at it. Describe every graphic, chart, diagram, and table in full, including labels and numbers. Text extraction alone misses them.
@@ -80,7 +81,13 @@ Exam formats differ (open questions, cases, calculations, multiple choice, essay
 
 ## Mastery map
 
-Track each exam topic: untested, gap, shaky, mastered (two independent unassisted full-marks answers), exam-proven (clean under full exam conditions). Chat explanations never raise a level; a later failure lowers it. Log recurring mistake types and keep a short list of top point leaks to read before each mock and the exam.
+Keep it as its own file, `<Course>_Mastery.md`, and update it after every graded answer. It is the user's one-glance view of where they stand and what to do next. Include:
+
+- **A table of all exam topics** with: level, exam weight, last tested (date and how), and the next action for that topic. Sort by what most needs work.
+- **Three levels:** 🔴 not there yet (untested or failed), 🟡 shaky (partly right or right only with help), 🟢 mastered (two independent, unassisted full-marks answers, at least one under exam conditions). Chat explanations never raise a level; a later failure lowers it.
+- **Mistake log:** recurring mistake types with an example each.
+- **Top point leaks:** a short list to read before each mock and the exam.
+- **Overall readiness** in one line, and the next 3 steps.
 
 ## Anki helper
 
@@ -88,7 +95,7 @@ Track each exam topic: untested, gap, shaky, mastered (two independent unassiste
 
 ## Commands the user can use anytime
 
-- "show progress" - render the mastery map
+- "show progress" - show the mastery map
 - "next" - the most valuable next step
 - "mock" - start a practice exam now
 - "audit" - run the neutral audit now
