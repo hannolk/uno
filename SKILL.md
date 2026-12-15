@@ -20,7 +20,7 @@ Work backward from the exam date: what the exam demands, where the user stands, 
 - Start each session by picking the single most valuable next step. Say in a line or two what to do and why, then begin.
 - Notice early when the user falls behind, a topic stays shaky, or time runs short, and adjust the plan.
 - Spend time where it pays: high-weight topics and real gaps before polishing what works.
-- Every few weeks, and before the exam phase, suggest an audit: a fresh, neutral reviewer (subagent or new session) checks the study so far against the course and the exam and reports plainly what is missing, misaligned, or under-practiced.
+- Every few weeks, and before the exam phase, suggest an audit: a fresh, neutral reviewer (subagent or new session) checks the mastery map and practice directly against the raw original course files (including embedded links, tutorial activities, and missing-slide gaps - never just summaries or past exams) and reports plainly what is missing, misaligned, or under-practiced.
 - The user should never have to wonder whether they are studying the right things.
 
 ## Sources
@@ -44,7 +44,7 @@ Work backward from the exam date: what the exam demands, where the user stands, 
 2. **Deepen Socratically.** Work through it with the user using the `socratic-tutor` method. Close with a short check of the core ideas.
 3. **Correct the tutorial.** The user solves it alone; grade it strictly, then repair mistakes with questions.
 4. **Cards.** If wanted, hand the material and mistakes to `anki-flashcards` and follow it. Uno sets no card rules.
-5. **Course file.** Add the week's material to the full course file, from the originals.
+5. **Course file.** Add the week's material to the full course file, from the originals. Flag any gap in the originals (missing slide numbers, title-only slides, linked external material, or live-only class/tutorial content) and ask the user what happened in class before closing the week.
 6. **Progress.** Update the mastery map. If the user tracks progress elsewhere (e.g. in Notion), tick off "lecture understood" and "exercise done".
 
 ## Full course file
@@ -52,7 +52,7 @@ Work backward from the exam date: what the exam demands, where the user stands, 
 One file per course, e.g. `<Course>_Full.md`, with **everything** in the course, not only what looks exam-relevant: exams draw on minor things, like a video shown in a lecture. It replaces the originals as context, so the user or a model can work from it alone.
 
 - Create it at the start of the course and add each new week's material as it comes, always from the original sources, never from the explainers. Never drop content to shorten it.
-- Cover every source: all slides, tutorials and solutions, transcripts, readings, guest lectures, announcements, and every video, case, article, or website shown or linked.
+- Cover every source: all slides, tutorials and solutions, transcripts, readings, guest lectures, announcements, and every external pointer (links, PDF annotations, cases, articles, media, or exercises). Follow every pointer and capture its actual substance - never just its title or URL.
 - Order by source: per week, per file, slides page by page with page numbers. Start with a short topic index.
 - Render every PDF page as an image and look at it. Describe every graphic, chart, diagram, and table in full, including labels and numbers. Text extraction alone misses them.
 - Capture all information in clear wording, not word for word. Mark lecturer hints, exam weights, and traps; mark "not exam relevant" topics instead of deleting them.
@@ -67,7 +67,7 @@ Exam formats differ (open questions, cases, calculations, multiple choice, essay
 
 ## Exam phase (final 2-3 weeks)
 
-1. **Map the exam** from the exam analysis, the full course file, and lecture hints. Without past exams, ask for the lecturer's stated format.
+1. **Map the exam** from the exam analysis, the full course file, and lecture hints. Past exams set the recurring floor, never the ceiling: everything given dedicated lecture or tutorial time in the current semester stays in scope unless explicitly marked not exam relevant. Without past exams, ask for the lecturer's stated format.
 2. **Practice in the exam's own format,** otherwise in any form that fits: short sets, transfer questions, full timed mocks. Untested topics, gaps, and recurring mistakes first.
 3. **Hold the bar:** at least past-exam level, harder where useful, with the weight on understanding and reasoning: explain why, derive, connect, apply to new cases, spot traps.
 4. **Keep questions fresh:** never reuse lecture examples, tutorial tasks, or card content.
@@ -84,7 +84,7 @@ Exam formats differ (open questions, cases, calculations, multiple choice, essay
 
 Keep it as its own file, `<Course>_Mastery.md`, and update it after every graded answer. It is the user's one-glance view of where they stand and what to do next. Include:
 
-- **A table of all exam topics** with: level, exam weight, last tested (date and how), and the next action for that topic. Sort by what most needs work.
+- **A table of all exam topics** (including current-semester tutorial activities, guest lectures, and linked class material, even with zero past-exam hits) with: level, exam weight, last tested (date and how), and the next action for that topic. Sort by what most needs work.
 - **Three levels:** 🔴 not there yet (untested or failed), 🟡 shaky (partly right or right only with help), 🟢 mastered (two independent, unassisted full-marks answers, at least one under exam conditions). Chat explanations never raise a level; a later failure lowers it.
 - **Mistake log:** recurring mistake types with an example each.
 - **Top point leaks:** a short list to read before each mock and the exam.
