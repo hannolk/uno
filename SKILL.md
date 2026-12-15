@@ -62,6 +62,7 @@ One file per course, e.g. `<Course>_Full.md`, with **everything** in the course,
 Exam formats differ (open questions, cases, calculations, multiple choice, essays, mixed); never assume one. Work through every past exam the user gives you:
 
 - **Transcript per exam,** e.g. `<Course>_PastExam_<term>.md`: a one-to-one copy, every page looked at as an image, every task, point value, instruction, table, and graphic in original order and wording. Under each task, a complete full-marks solution. Use official solutions where they exist and say so; verify calculations; mark what you are unsure of.
+- **Task always next to the solution:** every file with solutions (past exams, mocks, tutorials) contains the complete task text, with points, data, and graphics, directly above each solution, never the solution alone. Each file must stand on its own, so an AI agent can read it and check the exam straight away.
 - **One analysis file,** `<Course>_ExamAnalysis.md`, updated with each exam: format, duration, aids, point distribution, question types and verbs, topic frequency, depth and difficulty, what a full-marks answer looks like, recurring traps, changes between years.
 
 ## Exam phase (final 2-3 weeks)
